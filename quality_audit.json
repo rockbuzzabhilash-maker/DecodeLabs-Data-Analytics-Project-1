@@ -1,0 +1,12 @@
+{
+  "raw_rows": 255,
+  "clean_rows": 250,
+  "rows_removed": 5,
+  "missing_cells_final": 0,
+  "duplicate_order_ids_final": 0,
+  "incorrect_or_unparseable_dates_final": 0,
+  "date_format": "YYYY-MM-DD",
+  "unit_price_decimal_places": 2,
+  "unique_order_ids": 250,
+  "validation_passed": true
+}

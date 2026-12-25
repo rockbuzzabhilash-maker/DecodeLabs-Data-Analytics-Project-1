@@ -1,0 +1,7 @@
+Change_ID,Description,Impact,Status
+CR001,Trimmed whitespace and standardized text casing.,"Consistent, comparable text values.",Resolved
+CR002,Mapped known city aliases to canonical city names.,Reduced category fragmentation.,Resolved
+CR003,Parsed mixed date formats and standardized to YYYY-MM-DD.,0 unparseable dates identified; invalid dates retained as blank for review.,Resolved
+CR004,"Converted quantity, unit price and age to numeric types; price rounded to 2 decimals.",Numeric fields are analysis-ready.,Resolved
+CR005,Imputed numeric gaps with median and categorical gaps with mode; removed rows missing critical fields.,42 missing cells examined; 0 rows with missing critical values removed.,Resolved
+CR006,"Removed duplicate transaction IDs, keeping the first occurrence.",5 duplicate-ID rows removed.,Resolved

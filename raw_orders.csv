@@ -1,0 +1,256 @@
+Order_ID,Customer,City,Order_Date,Product,Quantity,Unit_Price,Status,Customer_Age
+ORD00001,Customer 087,PONDICHERRY,2024-02-02,Nexus-X,6,899.99,Processing,39.0
+ORD00002,Customer 072,PONDICHERRY,2024-06-07,SoundWave,7,199.99,Shipped,51.0
+ORD00003,Customer 090, Puducherry ,2024/03/14,HomeHub,1,899.99,,64.0
+ORD00004,Customer 013,mumbai,25/09/2024,PixelOne, 6 ,1499.97,Delivered,55.0
+ORD00005,Customer 071,BOM,"Jul 06, 2024",HomeHub,1,"$2,499.00",Delivered,39.0
+ORD00006,Customer 099,Puducherry,"Jul 01, 2024",HomeHub,3,349.50,Delivered,62.0
+ORD00007,Customer 021,BANGALORE,2024-10-12,AeroBook, 5 , INR 599.00 ,Delivered,57.0
+ORD00008,Customer 049, MUMBAI ,"Jul 18, 2024",AeroBook, 4 ,599.00,Delivered,28.0
+ORD00009,Customer 052,PONDICHERRY,03/02/2024,HomeHub, 4 ,2499.00,Delivered,21.0
+ORD00010,Customer 019, Bangalore ,"Nov 09, 2024",AeroBook, 6 , INR 349.50 ,Delivered,48.0
+ORD00011,Customer 018,bengaluru,"Mar 01, 2024",AeroBook,6,"$1,499.97",Cancelled,
+ORD00012,Customer 050, Bangalore ,2024-01-25,Nexus-X,7, INR 599.00 ,Cancelled,60.0
+ORD00013,  Customer 099  ,Puducherry,"Sep 04, 2024",SoundWave, 6 ," INR 1,499.97 ",Delivered,27.0
+ORD00014,Customer 065, Bangalore ,2024/05/12,PixelOne, 4 , INR 599.00 ,Shipped,
+ORD00015,Customer 070,PONDICHERRY,"Jul 18, 2024",Nexus-X,2,"$1,499.97",Processing,50.0
+ORD00016,Customer 008, Puducherry ,2024/12/02,PixelOne,6,$599.00,Shipped,64.0
+ORD00017,Customer 071,PONDICHERRY,2024-05-29,Nexus-X, 3 ,2499.00,Shipped,35.0
+ORD00018,Customer 057, MUMBAI ,2024/01/28,HomeHub, 4 ,"$1,499.97",Cancelled,
+ORD00019,Customer 076,Bengaluru,17/06/2024,AeroBook,1," INR 1,499.97 ",Shipped,40.0
+ORD00020,Customer 066, Bangalore ,2024-04-30,Nexus-X,,$899.99,Shipped,50.0
+ORD00021,Customer 053, MUMBAI ,09/12/2024,SoundWave, 4 ,199.99,Shipped,57.0
+ORD00022,Customer 087,BLR,2024/08/17,Nexus-X,5,$199.99,Processing,32.0
+ORD00023,Customer 018,Bengaluru,"Oct 07, 2024",SoundWave, 6 ,599.00,Cancelled,56.0
+ORD00024,Customer 007, Bangalore ,2024/11/03,PixelOne,3," INR 2,499.00 ",Processing,31.0
+ORD00025,Customer 008,BANGALORE,28/03/2024,AeroBook, 5 ,899.99,Shipped,24.0
+ORD00026,Customer 020,BOM,2024/10/30,Nexus-X, 2 ,"$1,499.97", shipped ,18.0
+ORD00027,Customer 075,Mumbai,2024-10-17,AeroBook,6,1499.97,Cancelled,49.0
+ORD00028,Customer 087,PONDICHERRY,21/06/2024,HomeHub,5,349.50,Shipped,55.0
+ORD00029,Customer 034,Mumbai,21/07/2024,Nexus-X, 4 ,$899.99,Shipped,
+ORD00030,Customer 059,PONDICHERRY,14/01/2024,PixelOne,, INR 349.50 ,Delivered,
+ORD00031,Customer 065,bengaluru,2024/06/09, NEXUS-X ,5, INR 899.99 ,Delivered,40.0
+ORD00032,Customer 070, Bangalore ,2024-11-08,PixelOne, 4 ,199.99,Delivered,54.0
+ORD00033,Customer 015,Puducherry,2024-07-28,HomeHub, 5 ,899.99,Processing,44.0
+ORD00034,Customer 027,PONDICHERRY,03/02/2024,HomeHub, 4 ," INR 1,499.97 ",Delivered,32.0
+ORD00035,Customer 001,PY,"Aug 08, 2024",SoundWave,1,$599.00,Delivered,38.0
+ORD00036,Customer 089,,24/12/2024,PixelOne,2,349.50,Shipped,37.0
+ORD00037,Customer 040,PY,"Dec 28, 2024",Nexus-X,6,199.99,Delivered,29.0
+ORD00038,Customer 080, Bangalore ,26/10/2024,PixelOne, 1 ," INR 2,499.00 ",Shipped,31.0
+ORD00039,Customer 053,BANGALORE,30/11/2024,AeroBook, 3 , INR 599.00 ,Shipped,49.0
+ORD00040,Customer 059,Mumbai,2024-02-16,AeroBook,4,899.99,Delivered,55.0
+ORD00041,Customer 009, MUMBAI ,29/12/2024,AeroBook, 5 ,$599.00,Delivered,37.0
+ORD00042,Customer 023,mumbai,2024/06/01,HomeHub, 6 ,349.50,Delivered,26.0
+ORD00043,Customer 050,BLR,2024/05/02,Nexus-X,1, INR 199.99 ,Shipped,22.0
+ORD00044,Customer 086, MUMBAI ,2024/10/08,Nexus-X,6,"$1,499.97",Delivered,40.0
+ORD00045,Customer 090,PY,2024-09-18,PixelOne, 2 ,"$2,499.00",Delivered,42.0
+ORD00046,Customer 052,PONDICHERRY,08/12/2024,AeroBook, 2 , INR 599.00 ,Processing,51.0
+ORD00047,Customer 087,mumbai,29/06/2024,PixelOne, 4 ,$199.99,Shipped,36.0
+ORD00048,Customer 087, Puducherry ,28/03/2024,SoundWave,3,1499.97,Delivered,48.0
+ORD00049,Customer 059,Bengaluru,09/08/2024,AeroBook,3,"$2,499.00",Cancelled,22.0
+ORD00050,Customer 084,PY,05/05/2024,HomeHub,1,599.00,Processing,64.0
+ORD00051,Customer 016, Bangalore ,13/05/2024,SoundWave,7, INR 599.00 ,Cancelled,51.0
+ORD00052,Customer 058,BANGALORE,"Jun 15, 2024",SoundWave, 2 ,1499.97,,64.0
+ORD00053,Customer 031, Bangalore ,2024/04/06,PixelOne, 6 ,349.50,Delivered,52.0
+ORD00054,Customer 091, MUMBAI ,2024-10-14,PixelOne,4,"$1,499.97",Shipped,31.0
+ORD00055,Customer 054,BLR,2024/01/29,SoundWave,1,599.00,Cancelled,61.0
+ORD00056,Customer 054, Puducherry ,2024/02/16,Nexus-X, 4 ,"$1,499.97",Shipped,27.0
+ORD00057,Customer 086,BOM,"Sep 20, 2024",AeroBook, 3 ,"$1,499.97",Cancelled,45.0
+ORD00058,Customer 011,PY,2024/07/18,AeroBook,2, INR 599.00 ,Cancelled,59.0
+ORD00059,Customer 059,Bengaluru,08/01/2024,SoundWave,6,$599.00,Delivered,
+ORD00060,Customer 096,mumbai,"Aug 30, 2024",SoundWave,4,$349.50,Processing,48.0
+ORD00061,Customer 080,Mumbai,2024-02-21,AeroBook,5,199.99,Shipped,49.0
+ORD00062,Customer 099,Bengaluru,2024/08/17,AeroBook, 1 ," INR 1,499.97 ",Delivered,37.0
+ORD00063,Customer 040, Bangalore ,2024-10-14,HomeHub,1, INR 349.50 ,Cancelled,41.0
+ORD00064,Customer 088, MUMBAI ,2024-03-09,AeroBook, 3 , INR 899.99 ,Processing,
+ORD00065,Customer 002, Puducherry ,"Sep 04, 2024",Nexus-X, 1 ,349.50,Cancelled,46.0
+ORD00066,Customer 094,BOM,2024/10/16,Nexus-X,2,$349.50,Delivered,62.0
+ORD00067,Customer 012, Puducherry ,2024/12/27,HomeHub,5,$599.00,Delivered,34.0
+ORD00068,Customer 042,BOM,2024/08/11,AeroBook, 5 ,349.50,Shipped,19.0
+ORD00069,Customer 072,mumbai,"Feb 25, 2024",AeroBook, 7 , INR 599.00 ,Processing,41.0
+ORD00070,Customer 089,PY,2024-06-19,AeroBook,6, INR 199.99 ,Cancelled,21.0
+ORD00071,Customer 089, Puducherry ,2024/04/10,SoundWave, 4 ,1499.97,Shipped,41.0
+ORD00072,Customer 046,mumbai,"Jun 10, 2024",HomeHub, 7 , INR 199.99 ,Cancelled,45.0
+ORD00073,Customer 096,Mumbai,"Jul 16, 2024",PixelOne,4,"$1,499.97",Shipped,30.0
+ORD00074,Customer 030,BLR,2024/12/14,AeroBook, 3 ,899.99,Delivered,42.0
+ORD00075,Customer 071,bengaluru,2024-11-06,PixelOne,4,349.50,Delivered,19.0
+ORD00076,Customer 057, Puducherry ,2024/05/12,AeroBook, 6 ,$199.99,Delivered,
+ORD00077,Customer 010,BANGALORE,"Jul 17, 2024",Nexus-X, 1 ,$349.50,Processing,44.0
+ORD00078,Customer 078,Bengaluru,"Apr 25, 2024",AeroBook, 1 , INR 899.99 ,Shipped,50.0
+ORD00079,Customer 079,PY,2024/02/13,SoundWave,2,$349.50,Processing,49.0
+ORD00080,Customer 021,Bengaluru,"Sep 23, 2024",AeroBook,6,2499.00,Processing,54.0
+ORD00081,Customer 090,Mumbai,2024/04/27,SoundWave, 1 ,$899.99,Cancelled,61.0
+ORD00082,Customer 083,bengaluru,"Dec 21, 2024",AeroBook,2,349.50,Shipped,19.0
+ORD00083,Customer 057, MUMBAI ,2024-02-21,AeroBook, 4 , INR 899.99 ,Processing,35.0
+ORD00084,Customer 056,BOM,2024/04/23,PixelOne,6,599.00,Delivered,56.0
+ORD00085,Customer 074,Puducherry,2024-12-17,PixelOne, 3 , INR 349.50 ,Processing,63.0
+ORD00086,Customer 012,BLR,2024/08/19,SoundWave, 3 , INR 899.99 ,Cancelled,42.0
+ORD00087,Customer 089,Mumbai,"Nov 26, 2024",SoundWave, 2 ,"$2,499.00",Cancelled,62.0
+ORD00088,Customer 015,Mumbai,2024-03-06,SoundWave, 2 ,$899.99,Cancelled,20.0
+ORD00089,Customer 080,PONDICHERRY,2024/04/19,Nexus-X, 4 ," INR 2,499.00 ",Cancelled,65.0
+ORD00090,Customer 090,PONDICHERRY,2024-02-25,SoundWave, 7 ,$199.99,Cancelled,53.0
+ORD00091,Customer 012, Bangalore ,04/11/2024,Nexus-X,, INR 349.50 ,Shipped,60.0
+ORD00092,Customer 054, Bangalore ,2024-02-12,SoundWave, 4 , INR 599.00 ,Cancelled,33.0
+ORD00093,Customer 009, MUMBAI ,2024/01/09,AeroBook,6,599.00,Delivered,
+ORD00094,Customer 020,mumbai,"May 29, 2024",PixelOne, 3 ," INR 2,499.00 ",Cancelled,22.0
+ORD00095,Customer 090,PY,"Sep 25, 2024",SoundWave,6,$599.00,Shipped,30.0
+ORD00096,Customer 091, Puducherry ,02/01/2024,SoundWave, 7 ," INR 2,499.00 ",Cancelled,29.0
+ORD00097,Customer 013, MUMBAI ,2024/01/12,AeroBook, 1 ,199.99,Cancelled,57.0
+ORD00098,Customer 080, Bangalore ,2024/11/21,AeroBook, 2 ,"$1,499.97",Cancelled,26.0
+ORD00099,Customer 070, Puducherry ,"May 14, 2024",Nexus-X, 5 ," INR 1,499.97 ",Processing,59.0
+ORD00100,Customer 098,Puducherry,17/01/2024,Nexus-X,2,$349.50,Processing,32.0
+ORD00101,Customer 046,Mumbai,"Dec 30, 2024",AeroBook, 6 ,349.50,Delivered,64.0
+ORD00102,Customer 011,BOM,01/07/2024,AeroBook,4,599.00,Cancelled,24.0
+ORD00103,Customer 059,PONDICHERRY,2024/12/07,AeroBook, 1 ,$349.50,Delivered,29.0
+ORD00104,Customer 076,Puducherry,2024/04/11,Nexus-X, 1 ,$199.99,Delivered,50.0
+ORD00105,Customer 014,PONDICHERRY,"Dec 19, 2024",SoundWave, 1 ,$349.50,Shipped,42.0
+ORD00106,Customer 036,mumbai,"Dec 04, 2024",HomeHub, 5 ,1499.97,Processing,45.0
+ORD00107,Customer 080, Puducherry ,2024/06/01,Nexus-X,2,2499.00,Delivered,56.0
+ORD00108,Customer 094,PY,2024-01-10,AeroBook, 6 ,199.99,Shipped,53.0
+ORD00109,Customer 068,BANGALORE,"Oct 28, 2024",PixelOne, 1 ,599.00,Delivered,23.0
+ORD00110,Customer 019,BLR,2024/07/26,PixelOne,7,$199.99,Shipped,37.0
+ORD00111,Customer 059,Puducherry,"Dec 21, 2024",SoundWave,3,$199.99,Delivered,41.0
+ORD00112,Customer 080,PONDICHERRY,2024/07/04,PixelOne,5,$349.50,Delivered,63.0
+ORD00113,Customer 006,PY,2024-07-09,AeroBook,3,2499.00,Processing,62.0
+ORD00114,Customer 048, MUMBAI ,2024-07-01,SoundWave, 1 ,$899.99,Cancelled,44.0
+ORD00115,Customer 089,PY,2024/02/24,AeroBook,5,"$2,499.00",Delivered,23.0
+ORD00116,Customer 070, Bangalore ,2024/09/21,SoundWave, 1 ," INR 1,499.97 ",Delivered,38.0
+ORD00117,Customer 083, Bangalore ,"Jan 03, 2024",SoundWave,7,199.99,Processing,46.0
+ORD00118,Customer 076, Bangalore ,07/03/2024,PixelOne,7," INR 1,499.97 ",Shipped,
+ORD00119,Customer 070,bengaluru,06/06/2024,PixelOne,4,899.99,Delivered,55.0
+ORD00120,Customer 003, Bangalore ,2024-11-05,Nexus-X, 1 ,899.99,Shipped,23.0
+ORD00121,Customer 100,Mumbai,15/04/2024,Nexus-X, 6 ,$349.50,Delivered,
+ORD00122,Customer 059,Puducherry,2024-06-17,HomeHub, 2 , INR 599.00 ,Processing,43.0
+ORD00123,Customer 010,BANGALORE,2024/10/06,SoundWave, 5 ," INR 2,499.00 ",Processing,
+ORD00124,Customer 049, MUMBAI ,01/10/2024,HomeHub, 5 , INR 349.50 ,Delivered,37.0
+ORD00125,Customer 030,Mumbai,2024/02/13,HomeHub,,"$2,499.00",Cancelled,
+ORD00126,Customer 086,Mumbai,2024/02/11,SoundWave,,"$2,499.00",Delivered,59.0
+ORD00127,Customer 013,Mumbai,2024/04/10,AeroBook, 4 ,899.99,Delivered,29.0
+ORD00128,Customer 086,bengaluru,2024-04-08,HomeHub, 2 ,"$2,499.00",Cancelled,
+ORD00129,Customer 020, Puducherry ,"Nov 02, 2024",Nexus-X,6,2499.00,Cancelled,23.0
+ORD00130,Customer 055,bengaluru,"Nov 17, 2024",Nexus-X,1,$599.00,Processing,46.0
+ORD00131,Customer 001, Puducherry ,2024-05-10,PixelOne, 2 ,$349.50,Shipped,57.0
+ORD00132,Customer 049,Bengaluru,2024/04/26,HomeHub,3,2499.00,,24.0
+ORD00133,Customer 007,mumbai,30/11/2024,PixelOne,7, INR 899.99 ,Shipped,25.0
+ORD00134,Customer 063,Bengaluru,2024-02-26,HomeHub, 2 , INR 899.99 ,Cancelled,25.0
+ORD00135,Customer 037,Mumbai,15/06/2024,PixelOne,1,$899.99,Cancelled,19.0
+ORD00136,Customer 039,Puducherry,2024-09-15,PixelOne,1,349.50,Shipped,26.0
+ORD00137,Customer 023,BLR,"Oct 30, 2024",PixelOne, 1 ,$599.00,Shipped,46.0
+ORD00138,Customer 056,mumbai,07/07/2024,HomeHub,5,"$1,499.97",Processing,36.0
+ORD00139,Customer 038,BOM,"Oct 29, 2024",Nexus-X, 3 ," INR 2,499.00 ",Processing,42.0
+ORD00140,Customer 014,BOM,"Sep 25, 2024",Nexus-X, 7 ,1499.97,Shipped,58.0
+ORD00141,Customer 029,Mumbai,2024/07/14,HomeHub, 1 ,$599.00,Delivered,26.0
+ORD00142,Customer 031,bengaluru,2024-11-20,Nexus-X,2,$349.50,Processing,29.0
+ORD00143,Customer 060, Bangalore ,22/08/2024,PixelOne, 4 ,2499.00,Cancelled,37.0
+ORD00144,Customer 057,PY,"Apr 13, 2024",HomeHub, 1 ,199.99,Delivered,35.0
+ORD00145,Customer 005,Mumbai,2024-12-03,HomeHub, 4 ,"$2,499.00",Processing,22.0
+ORD00146,Customer 058,BOM,2024-02-04,PixelOne,6, INR 199.99 ,Shipped,20.0
+ORD00147,Customer 044, MUMBAI ,2024/05/27,HomeHub,7,"$1,499.97",Processing,22.0
+ORD00148,Customer 047,PY,2024-11-01,AeroBook,6," INR 1,499.97 ",Delivered,61.0
+ORD00149,Customer 013,Mumbai,2024/03/28,SoundWave, 7 ,349.50,Cancelled,56.0
+ORD00150,Customer 084,Mumbai,30/07/2024,PixelOne, 6 ,$899.99,Cancelled,48.0
+ORD00151,Customer 083,BLR,2024-08-12,HomeHub,6,1499.97,Cancelled,24.0
+ORD00152,Customer 099,PONDICHERRY,2024-10-28,PixelOne, 4 ,349.50,Cancelled,42.0
+ORD00153,Customer 085, Bangalore ,18/12/2024,AeroBook,7,2499.00,Delivered,40.0
+ORD00154,Customer 093,PONDICHERRY,2024/10/13,AeroBook,3," INR 1,499.97 ",Cancelled,48.0
+ORD00155,Customer 030, Bangalore ,"Apr 01, 2024",SoundWave, 2 , INR 199.99 ,Shipped,24.0
+ORD00156,Customer 065,BOM,07/06/2024,SoundWave, 4 ,$199.99,Cancelled,38.0
+ORD00157,Customer 092,BLR,08/08/2024,AeroBook,2,$599.00,Processing,35.0
+ORD00158,Customer 029,BOM,03/07/2024,Nexus-X,3,"$1,499.97",Cancelled,33.0
+ORD00159,Customer 011,BOM,2024/06/07,Nexus-X, 3 ,349.50,Delivered,50.0
+ORD00160,Customer 037,Bengaluru,"Mar 26, 2024",Nexus-X,3,1499.97,Cancelled,63.0
+ORD00161,Customer 028,Puducherry,2024/09/01,AeroBook, 7 ,2499.00,Shipped,41.0
+ORD00162,Customer 007,PONDICHERRY,2024/10/08,HomeHub,3,$599.00,Shipped,43.0
+ORD00163,Customer 081,Mumbai,2024/12/16,HomeHub,6, INR 599.00 ,Shipped,49.0
+ORD00164,Customer 024, Puducherry ,"Mar 14, 2024",AeroBook, 6 ,899.99,Processing,43.0
+ORD00165,Customer 082,PY,2024-10-06,PixelOne,5,$199.99,Cancelled,31.0
+ORD00166,Customer 099,Mumbai,2024-03-05,PixelOne,6,199.99,Delivered,27.0
+ORD00167,Customer 090,bengaluru,"Aug 06, 2024",Nexus-X, 5 , INR 899.99 ,,59.0
+ORD00168,Customer 006,Puducherry,01/12/2024,AeroBook,1,"$2,499.00",Shipped,
+ORD00169,Customer 097,bengaluru,"Aug 20, 2024",PixelOne,1,$899.99,Shipped,52.0
+ORD00170,Customer 052,,2024-07-30,PixelOne, 1 ,$899.99,Cancelled,62.0
+ORD00171,Customer 011,BOM,21/09/2024,PixelOne, 1 ," INR 2,499.00 ",Cancelled,64.0
+ORD00172,Customer 042,bengaluru,02/03/2024,SoundWave,6,599.00,Delivered,
+ORD00173,Customer 094,BOM,2024/06/11,SoundWave,6,"$2,499.00",Delivered,56.0
+ORD00174,Customer 004,PY,"Dec 05, 2024",SoundWave,7,$199.99,Shipped,30.0
+ORD00175,Customer 047,PONDICHERRY,2024-09-20,SoundWave, 5 , INR 199.99 ,Cancelled,22.0
+ORD00176,Customer 074,,08/07/2024,Nexus-X,5,$349.50,Shipped,26.0
+ORD00177,Customer 095,PONDICHERRY,2024/02/17,PixelOne,4,199.99,Shipped,45.0
+ORD00178,Customer 028,Mumbai,2024/06/22,HomeHub, 4 ,"$1,499.97",Delivered,43.0
+ORD00179,Customer 092,Puducherry,22/09/2024,SoundWave,6,"$2,499.00",Cancelled,56.0
+ORD00180,Customer 047,Bengaluru,"Jul 07, 2024",PixelOne,4,349.50,Shipped,46.0
+ORD00181,Customer 060, Bangalore ,20/02/2024,AeroBook, 7 ,"$2,499.00",Shipped,23.0
+ORD00182,Customer 099,PY,2024-10-13,Nexus-X, 1 ," INR 1,499.97 ",Cancelled,22.0
+ORD00183,Customer 017,PY,27/06/2024,Nexus-X, 5 ,"$1,499.97",Shipped,
+ORD00184,Customer 042,Bengaluru,2024-12-02,SoundWave,6,349.50,Shipped,50.0
+ORD00185,Customer 017,mumbai,"Sep 23, 2024",HomeHub, 3 ," INR 1,499.97 ",Delivered,61.0
+ORD00186,Customer 073,PONDICHERRY,2024-10-25,HomeHub, 6 ,899.99,Processing,30.0
+ORD00187,Customer 080,bengaluru,2024-10-17,Nexus-X, 3 , INR 899.99 ,Processing,33.0
+ORD00188,Customer 039,BOM,"Apr 24, 2024",HomeHub, 2 ," INR 2,499.00 ",Cancelled,25.0
+ORD00189,Customer 044,,01/02/2024,Nexus-X,7,$899.99,,39.0
+ORD00190,Customer 041,,"Sep 26, 2024",PixelOne,3, INR 199.99 ,Shipped,
+ORD00191,Customer 038, MUMBAI ,"Mar 05, 2024",Nexus-X,4,2499.00,Cancelled,62.0
+ORD00192,Customer 064, Puducherry ,11/05/2024,SoundWave,6,899.99,Cancelled,41.0
+ORD00193,Customer 031,Mumbai,2024/02/21,PixelOne, 3 , INR 899.99 ,Shipped,65.0
+ORD00194,Customer 037,PY,2024-01-02,PixelOne, 6 ," INR 2,499.00 ",Processing,63.0
+ORD00195,Customer 052,BLR,03/06/2024,SoundWave,1,$349.50,Processing,58.0
+ORD00196,Customer 098,Puducherry,16/11/2024,HomeHub, 5 ,$199.99,Delivered,23.0
+ORD00197,Customer 072,PY,2024-06-23,HomeHub, 5 ,$199.99,Delivered,50.0
+ORD00198,Customer 092,bengaluru,2024/07/17,AeroBook,1,199.99,Delivered,
+ORD00199,Customer 021, MUMBAI ,2024/09/20,HomeHub, 6 , INR 599.00 ,Cancelled,32.0
+ORD00200,Customer 048, Puducherry ,"Dec 19, 2024",PixelOne,4,$349.50,Delivered,39.0
+ORD00201,Customer 034,Puducherry,2024/01/05,Nexus-X, 3 , INR 899.99 ,Shipped,62.0
+ORD00202,Customer 005,PONDICHERRY,2024/09/26,Nexus-X,6, INR 899.99 ,Processing,
+ORD00203,Customer 053,BLR,2024/05/22,Nexus-X,7,$199.99,Cancelled,
+ORD00204,Customer 068, Puducherry ,06/09/2024,Nexus-X, 2 ," INR 1,499.97 ",Cancelled,58.0
+ORD00205,Customer 079,mumbai,2024/01/16,AeroBook, 1 , INR 899.99 ,Cancelled,65.0
+ORD00206,Customer 091,bengaluru,"Jan 09, 2024",AeroBook, 5 ,$199.99,Shipped,
+ORD00207,Customer 074, Puducherry ,"Aug 15, 2024",SoundWave,1,"$1,499.97",Cancelled,61.0
+ORD00208,Customer 045,Mumbai,11/11/2024,PixelOne,1, INR 349.50 ,Cancelled,29.0
+ORD00209,Customer 018, Puducherry ,2024/06/14,PixelOne, 2 ," INR 2,499.00 ",Processing,55.0
+ORD00210,Customer 007,PONDICHERRY,22/10/2024,HomeHub,2, INR 199.99 ,Processing,
+ORD00211,Customer 053, MUMBAI ,2024/04/15,PixelOne,5," INR 2,499.00 ",Cancelled,19.0
+ORD00212,Customer 069,mumbai,"Jan 02, 2024",AeroBook,1,199.99,Processing,20.0
+ORD00213,Customer 005,Bengaluru,26/10/2024,SoundWave, 5 ,2499.00,Processing,
+ORD00214,Customer 018,mumbai,2024-12-17,HomeHub, 2 , INR 349.50 ,Cancelled,58.0
+ORD00215,Customer 092, MUMBAI ,2024-03-30,AeroBook, 1 ," INR 1,499.97 ",Shipped,56.0
+ORD00216,Customer 055,bengaluru,"Dec 19, 2024",PixelOne, 7 , INR 199.99 ,Delivered,
+ORD00217,Customer 001, Bangalore ,2024-11-04,SoundWave,5,"$1,499.97",Delivered,58.0
+ORD00218,Customer 034,mumbai,2024/06/11,AeroBook,1, INR 599.00 ,Delivered,27.0
+ORD00219,Customer 088, Puducherry ,2024-02-11,AeroBook, 1 ,1499.97,Delivered,42.0
+ORD00220,Customer 020,PONDICHERRY,"Jul 16, 2024",Nexus-X, 6 ,899.99,Cancelled,48.0
+ORD00221,Customer 068,PONDICHERRY,"Feb 01, 2024",HomeHub,6,599.00,Cancelled,25.0
+ORD00222,Customer 074,Puducherry,2024-10-23,PixelOne,6, INR 199.99 ,Shipped,27.0
+ORD00223,Customer 008,Bengaluru,2024/01/06,PixelOne, 2 ,199.99,Cancelled,52.0
+ORD00224,Customer 093,BANGALORE,2024/07/09,HomeHub, 7 ," INR 1,499.97 ",Processing,47.0
+ORD00225,Customer 090,Mumbai,2024-07-04,PixelOne, 1 ,$199.99,Processing,47.0
+ORD00226,Customer 099, Puducherry ,2024-01-02,Nexus-X,1,$349.50,Shipped,60.0
+ORD00227,Customer 088,PY,"Jun 16, 2024",SoundWave,5,$599.00,Shipped,26.0
+ORD00228,Customer 001,PONDICHERRY,2024-05-15,PixelOne,1," INR 1,499.97 ",Processing,26.0
+ORD00229,Customer 045,BOM,2024/05/17,SoundWave, 7 ,899.99,Shipped,40.0
+ORD00230,Customer 009,BOM,2024-07-17,AeroBook,6,349.50,Processing,48.0
+ORD00231,Customer 052,PONDICHERRY,2024/11/14,Nexus-X,5, INR 599.00 ,Cancelled,24.0
+ORD00232,Customer 074,Bengaluru,31/03/2024,HomeHub, 7 ,899.99,Delivered,32.0
+ORD00233,Customer 008,bengaluru,01/06/2024,PixelOne, 5 ,$899.99,Shipped,51.0
+ORD00234,Customer 090,PY,2024/04/03,SoundWave, 5 , INR 599.00 ,Cancelled,63.0
+ORD00235,Customer 039, MUMBAI ,"Feb 27, 2024",AeroBook,2,599.00,Shipped,42.0
+ORD00236,Customer 027, MUMBAI ,2024/09/09,Nexus-X, 3 ,2499.00,Delivered,40.0
+ORD00237,Customer 049,PONDICHERRY,2024/02/17,Nexus-X, 1 ,2499.00,Processing,24.0
+ORD00238,Customer 028,BANGALORE,11/12/2024,AeroBook,2,$199.99,Shipped,32.0
+ORD00239,Customer 100,PY,2024/08/12,Nexus-X,,1499.97,Delivered,47.0
+ORD00240,Customer 060,mumbai,"May 26, 2024",SoundWave, 5 ," INR 2,499.00 ",Processing,37.0
+ORD00241,Customer 073, Puducherry ,"Feb 26, 2024",SoundWave,3,"$2,499.00",Shipped,28.0
+ORD00242,Customer 043, Puducherry ,2024-12-12,AeroBook,5,899.99,Shipped,33.0
+ORD00243,Customer 059,mumbai,01/12/2024,HomeHub, 1 ,$349.50,Shipped,38.0
+ORD00244,Customer 068,PONDICHERRY,23/06/2024,PixelOne,4, INR 199.99 ,Processing,28.0
+ORD00245,Customer 002,BANGALORE,2024-02-04,Nexus-X,5,599.00,Shipped,45.0
+ORD00246,Customer 069,PY,"Aug 03, 2024",SoundWave,5,899.99,Cancelled,49.0
+ORD00247,Customer 023,bengaluru,"Aug 02, 2024",Nexus-X, 5 , INR 899.99 ,Processing,33.0
+ORD00248,Customer 051, Bangalore ,30/03/2024,HomeHub, 6 ,$599.00,Processing,44.0
+ORD00249,Customer 084, MUMBAI ,2024/03/12,SoundWave,4,$899.99,Processing,48.0
+ORD00250,Customer 090,BANGALORE,2024/07/11,SoundWave,3," INR 2,499.00 ",Shipped,42.0
+ORD00006,Customer 099,Puducherry,"Jul 01, 2024",HomeHub,3,349.50,Delivered,62.0
+ORD00019,Customer 076,Bengaluru,17/06/2024,AeroBook,1," INR 1,499.97 ",Shipped,40.0
+ORD00021,Customer 009, MUMBAI ,29/12/2024,AeroBook, 5 ,$599.00,Delivered,37.0
+ORD00061,Customer 057, Puducherry ,2024/05/12,AeroBook, 6 ,$199.99,Delivered,
+ORD00091,Customer 059,Puducherry,"Dec 21, 2024",SoundWave,3,$199.99,Delivered,41.0
